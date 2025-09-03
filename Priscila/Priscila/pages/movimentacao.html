@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Movimentação de Estoque</title>
+  <link rel="stylesheet" href="/Priscila/Priscila/css/style.css">
+</head>
+<body>
+  <div class="container">
+    <h2>Movimentação de Estoque</h2>
+    <form action="/Priscila/Priscila/pages/home.html" method="get">
+      <label for="tipo">Tipo de Movimentação:</label>
+      <select id="tipo" name="tipo" required>
+        <option value="">Selecione</option>
+        <option value="entrada">Entrada</option>
+        <option value="saida">Saída</option>
+      </select>
+
+      <label for="produto">Produto:</label>
+      <select id="produto" name="produto" required>
+        <option value="">Selecione</option>
+        <!-- preencher dinamicamente -->
+      </select>
+
+      <label for="quantidade">Quantidade:</label>
+      <input type="number" id="quantidade" name="quantidade" min="1" required>
+
+      <label for="data">Data:</label>
+      <input type="date" id="data" name="data" required>
+
+      <label for="motivo">Motivo:</label>
+      <textarea id="motivo" name="motivo" rows="3"></textarea>
+
+      <button type="submit">Registrar Movimentação</button>
+    </form>
+    <a href="/Priscila/Priscila/pages/home.html"><button type="button" class="btn-secondary">Voltar</button></a>
+  </div>
+</body>
+</html>
